@@ -1,0 +1,6 @@
+{
+  "refunds": "Refunds only within 3 days of payment, minus Rs 100.",
+  "renewal": "The plan renews automatically every month until cancelled.",
+  "charges": "A Rs 50 delivery charge is added to each box.",
+  "cancellation": "Cancellation needs 30 days' written notice."
+}
